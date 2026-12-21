@@ -1,0 +1,301 @@
+{
+  "transport": [
+    {
+      "id": "FLT-101",
+      "type": "Flight",
+      "provider": "IndiGo",
+      "origin": "Hyderabad",
+      "destination": "Goa",
+      "price": 4500,
+      "duration": "1h 20m",
+      "details": "Direct flight HYD → GOI/GOX",
+      "cancellation_tier": "Standard"
+    },
+    {
+      "id": "t_rjy_kkd_1",
+      "type": "Train",
+      "provider": "Indian Railways (MEMU / Passenger)",
+      "origin": "Rajahmundry",
+      "destination": "Kakinada",
+      "price": 60,
+      "duration": "1h 30m",
+      "details": "Daily MEMU / Passenger trains between Rajahmundry (RJY) and Kakinada Town (CCT).",
+      "cancellation_tier": "Flexible"
+    },
+    {
+      "id": "t_rjy_kkd_2",
+      "type": "Train",
+      "provider": "Indian Railways (Express)",
+      "origin": "Rajahmundry",
+      "destination": "Kakinada",
+      "price": 150,
+      "duration": "1h 15m",
+      "details": "Direct express train services from Rajahmundry to Kakinada Port/Town.",
+      "cancellation_tier": "Flexible"
+    },
+    {
+      "id": "TRN-202",
+      "type": "Train",
+      "provider": "Vande Bharat / Express",
+      "origin": "Hyderabad",
+      "destination": "Goa",
+      "price": 1800,
+      "duration": "14h 30m",
+      "details": "Overnight train Hyderabad → Madgaon (MAO)",
+      "cancellation_tier": "Flexible"
+    },
+    {
+      "id": "FLT-201",
+      "type": "Flight",
+      "provider": "IndiGo 6E-402",
+      "origin": "Hyderabad",
+      "destination": "Araku",
+      "price": 4200,
+      "duration": "1h 15m (to Visakhapatnam) + 3h road",
+      "details": "Direct flight HYD → VTZ, then cab/bus to Araku",
+      "cancellation_tier": "Standard"
+    },
+    {
+      "id": "TRN-102",
+      "type": "Train",
+      "provider": "Vande Bharat Express (20834)",
+      "origin": "Hyderabad",
+      "destination": "Araku",
+      "price": 1850,
+      "duration": "8h 30m (to VTZ) + 4h Vistadome",
+      "details": "Secunderabad → Visakhapatnam (CC), connect to Kirandul Vistadome",
+      "cancellation_tier": "Flexible"
+    },
+    {
+      "id": "TRN-103",
+      "type": "Train",
+      "provider": "Godavari Express (12728) + Passenger",
+      "origin": "Hyderabad",
+      "destination": "Araku",
+      "price": 950,
+      "duration": "12h 15m",
+      "details": "Overnight Sleeper/3AC HYD → VTZ + 06:50 AM scenic hill train",
+      "cancellation_tier": "Flexible"
+    }
+  ],
+  "hotels": [
+    {
+      "id": "HTL-1",
+      "name": "Sea Breeze Resort",
+      "city": "Goa",
+      "price_per_night": 3500,
+      "rating": 4.4,
+      "area": "Calangute",
+      "highlights": "Pool, free breakfast, 10 min walk to Calangute Beach.",
+      "image_url": "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=500",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sea+Breeze+Resort+Calangute+Goa",
+      "cancellation_tier": "Flexible"
+    },
+    {
+      "id": "HTL-2",
+      "name": "Lagoon Luxury Suites",
+      "city": "Goa",
+      "price_per_night": 7500,
+      "rating": 4.8,
+      "area": "Baga",
+      "highlights": "Luxury suites, private balcony, rooftop pool near Baga Beach.",
+      "image_url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Lagoon+Luxury+Suites+Baga+Goa",
+      "cancellation_tier": "Non-Refundable"
+    },
+    {
+      "id": "HTL-3",
+      "name": "Palm Stay Budget Inn",
+      "city": "Goa",
+      "price_per_night": 1900,
+      "rating": 4.1,
+      "area": "Panaji",
+      "highlights": "Clean budget rooms, central Panaji location, Wi-Fi.",
+      "image_url": "https://images.unsplash.com/photo-1590490360182-c33d57733427?w=500",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Palm+Stay+Budget+Inn+Panaji+Goa",
+      "cancellation_tier": "Standard"
+    },
+    {
+      "id": "HTL-ARK-1",
+      "name": "Haritha Valley Resort",
+      "city": "Araku",
+      "price_per_night": 2400,
+      "rating": 4.2,
+      "area": "Araku Valley",
+      "highlights": "APTDC resort, valley views, multi-cuisine restaurant, family cottages.",
+      "image_url": "https://images.unsplash.com/photo-1566073771259-6a8506099945?w=500",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Haritha+Valley+Resort+Araku+Valley",
+      "cancellation_tier": "Flexible"
+    },
+    {
+      "id": "HTL-ARK-2",
+      "name": "Ushodaya Resorts",
+      "city": "Araku",
+      "price_per_night": 1800,
+      "rating": 4.1,
+      "area": "Near Coffee Museum",
+      "highlights": "Budget-friendly hill stay, bonfire area, free parking, garden sit-out.",
+      "image_url": "https://images.unsplash.com/photo-1582719508461-905c673771fd?w=500",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Ushodaya+Resorts+Araku+Valley",
+      "cancellation_tier": "Standard"
+    },
+    {
+      "id": "h_kkd_1",
+      "name": "Royal Park Hotel",
+      "city": "Kakinada",
+      "price_per_night": 2200,
+      "rating": 4.2,
+      "area": "Surya Rao Pet, Kakinada",
+      "highlights": "Central location, AC rooms, in-house dining, parking.",
+      "cancellation_tier": "Flexible",
+      "source": "Verified DB"
+    },
+    {
+      "id": "h_kkd_2",
+      "name": "Grand Kakinada by GRT Hotels",
+      "city": "Kakinada",
+      "price_per_night": 4200,
+      "rating": 4.5,
+      "area": "Bhanugudi Junction, Kakinada",
+      "highlights": "Upscale stay, restaurant, Wi-Fi, business & family friendly.",
+      "cancellation_tier": "Standard",
+      "source": "Verified DB"
+    },
+    {
+      "id": "h_rjy_1",
+      "name": "River Bay Resort",
+      "city": "Rajahmundry",
+      "price_per_night": 3500,
+      "rating": 4.4,
+      "area": "Godavari Riverfront, Rajahmundry",
+      "highlights": "River views, pool, restaurant, family friendly.",
+      "cancellation_tier": "Flexible",
+      "source": "Verified DB"
+    },
+    {
+      "id": "h_rjy_2",
+      "name": "Shelton Rajamahendri",
+      "city": "Rajahmundry",
+      "price_per_night": 3200,
+      "rating": 4.2,
+      "area": "J.N. Road, Rajahmundry",
+      "highlights": "Central location, AC rooms, in-house dining, parking.",
+      "cancellation_tier": "Standard",
+      "source": "Verified DB"
+    }
+  ],
+  "restaurants": [
+    {
+      "name": "Bamboo Chicken & Tribal Kitchen",
+      "city": "Araku",
+      "avg_cost_for_two": 600,
+      "rating": 4.4,
+      "highlights": "Authentic Araku Bamboo Chicken, Bongulo Chicken, local tribal flavors.",
+      "image_url": "https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=500",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Bamboo+Chicken+Araku+Valley"
+    },
+    {
+      "name": "Araku Coffee House",
+      "city": "Araku",
+      "avg_cost_for_two": 400,
+      "rating": 4.5,
+      "highlights": "Organic Arabica coffee, café snacks, scenic seating near Coffee Museum.",
+      "image_url": "https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=500",
+      "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Araku+Coffee+Museum+Cafe"
+    },
+    {
+      "id": "r_kkd_1",
+      "name": "Subbayya Gari Hotel",
+      "city": "Kakinada",
+      "rating": 4.3,
+      "avg_cost_for_two": 600,
+      "highlights": "Traditional Andhra meals, Banana leaf dining, Authentic local cuisine",
+      "source": "Verified DB"
+    },
+    {
+      "id": "r_kkd_2",
+      "name": "Ruchi Restaurant",
+      "city": "Kakinada",
+      "rating": 4.1,
+      "avg_cost_for_two": 800,
+      "highlights": "Biryani, Andhra-style seafood, Family dining",
+      "source": "Verified DB"
+    },
+    {
+      "id": "r_rjy_1",
+      "name": "Sri Kanya Comfort",
+      "city": "Rajahmundry",
+      "rating": 4.3,
+      "avg_cost_for_two": 700,
+      "highlights": "Famous Andhra biryani, South Indian thali, family dining.",
+      "source": "Verified DB"
+    },
+    {
+      "id": "r_rjy_2",
+      "name": "Godavari Ruchulu",
+      "city": "Rajahmundry",
+      "rating": 4.2,
+      "avg_cost_for_two": 600,
+      "highlights": "Traditional Godavari cuisine, seafood, local delicacies.",
+      "source": "Verified DB"
+    }
+  ],
+  "attractions": [
+    {
+      "city": "Goa",
+      "name": "Baga Beach",
+      "category": "Beach",
+      "entry_fee": 0,
+      "hours": "Open 24h"
+    },
+    {
+      "city": "Goa",
+      "name": "Fort Aguada",
+      "category": "Heritage",
+      "entry_fee": 50,
+      "hours": "9:30 AM - 6:00 PM"
+    },
+    {
+      "city": "Goa",
+      "name": "Basilica of Bom Jesus",
+      "category": "Culture",
+      "entry_fee": 0,
+      "hours": "9:00 AM - 6:30 PM"
+    },
+    {
+      "city": "Goa",
+      "name": "Dudhsagar Falls",
+      "category": "Nature",
+      "entry_fee": 400,
+      "hours": "7:00 AM - 5:00 PM"
+    },
+    {
+      "city": "Araku",
+      "name": "Borra Caves",
+      "category": "Nature",
+      "entry_fee": 80,
+      "hours": "10:00 AM - 5:00 PM"
+    },
+    {
+      "city": "Araku",
+      "name": "Araku Coffee Museum",
+      "category": "Culture",
+      "entry_fee": 20,
+      "hours": "9:00 AM - 6:00 PM"
+    },
+    {
+      "city": "Rajahmundry",
+      "name": "Godavari Arch Bridge",
+      "category": "Heritage",
+      "entry_fee": 0,
+      "hours": "Open 24h"
+    },
+    {
+      "city": "Rajahmundry",
+      "name": "ISKCON Rajahmundry",
+      "category": "Culture",
+      "entry_fee": 0,
+      "hours": "4:30 AM - 8:30 PM"
+    }
+  ]
+}

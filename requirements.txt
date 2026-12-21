@@ -1,0 +1,13 @@
+langgraph
+langchain
+langchain-core
+langchain-community
+langchain-google-genai
+langgraph-checkpoint-sqlite
+chromadb
+pypdf
+fastmcp
+langchain-mcp-adapters
+openpyxl
+streamlit
+python-dotenv

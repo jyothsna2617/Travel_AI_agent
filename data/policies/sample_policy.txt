@@ -1,0 +1,10 @@
+Standard Flight Cancellation Policy:
+- Cancellations made more than 48 hours before departure receive a 75% refund.
+- Cancellations within 48 hours of departure incur a 100% penalty (no refund).
+
+Flexible Train & Hotel Policy:
+- Free cancellation up to 24 hours before check-in or departure for a full 100% refund.
+- Cancellations within 24 hours are charged the first night or 25% of the fare.
+
+Non-Refundable Hotel Policy:
+- Bookings under the Non-Refundable tier receive 0% refund upon cancellation at any time.
